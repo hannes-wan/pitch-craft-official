@@ -1,8 +1,8 @@
 **Pitch Craft Community Edition is free to download and use.**
 
-DSP safety and UI stability update for Pitch Craft offline vocal pitch correction, formant shaping, and harmony export.
+Pitch Craft 0.1.7: Localized vocal demo & status, crisp L/R meters & compact inspector fit.
 
-- Hardened SwiftF0 vocal pitch tracking, pitch correction, vibrato and formant DSP, and pitch-editor viewport clipping with NaN and denormal guards.
-- Upgraded WAV, FLAC, and MIDI export plus project persistence to bounded atomic regular-file IO with safer native dialogs across Windows, macOS, and Linux.
+- Fixed top stereo meter L/R label spacing, localized vocal demo and status labels cleanly, and ensured the compact 960x640 inspector keeps every pitch tuning and formant control visible.
+- Wired full Session Craft sibling-stem bleed pruning for WAV/FLAC vocal sessions, made short-neighbor timing deterministic across architectures, and unified licensing.
 
 For features and platform downloads, see the official [Pitch Craft product page](https://hannes-software.com/pitch-craft/).
