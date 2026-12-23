@@ -1,8 +1,8 @@
 **Pitch Craft Community Edition is free to download and use.**
 
-Pitch Craft 0.1.7: Localized vocal demo & status, crisp L/R meters & compact inspector fit.
+Pitch Craft 0.1.8: FL Studio VST3 & Apple Silicon Logic Pro Audio Unit vocal pitch stability.
 
-- Fixed top stereo meter L/R label spacing, localized vocal demo and status labels cleanly, and ensured the compact 960x640 inspector keeps every pitch tuning and formant control visible.
-- Wired full Session Craft sibling-stem bleed pruning for WAV/FLAC vocal sessions, made short-neighbor timing deterministic across architectures, and unified licensing.
+- Hardened vocal pitch correction VST3 host pointer alignment for FL Studio, added scoped hardware FTZ/DAZ real-time denormal guards for low-latency tuning and formant playback, and eliminated steady-state Win32 UI frame allocations.
+- Fixed Apple Silicon Logic Pro out-of-process Audio Unit default window sizing, real-time audio lock initialization, and unfocused floating-window drags across vibrato, harmony, SwiftF0 analysis, and WAV/FLAC/MIDI export.
 
 For features and platform downloads, see the official [Pitch Craft product page](https://hannes-software.com/pitch-craft/).
