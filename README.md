@@ -7,19 +7,19 @@
 
 Offline vocal pitch correction software & Melodyne alternative for Windows, macOS & Linux. Edit notes, vibrato & formants free in Community Edition.
 
-Move a flat note up, ease back the vibrato or adjust the pitch drift at the end of a phrase. Compare with the original vocal as you edit.
+Loop a note in the standalone app and compare your edit with the original for free. With Professional or Team, save your project and export just the loop as WAV.
 
 **Pitch Craft Community Edition is free to download and use.** Try vocal tuning on your own recording and hear each edit in context.
 
 [Download Community Edition](https://hannes-software.com/pitch-craft/download/) · [Watch demo](https://hannes-software.com/watch/pitch-craft/) · [Product guide](https://hannes-software.com/pitch-craft/) · [Help](https://hannes-software.com/pitch-craft/help/) · [Report a bug](https://github.com/hannes-wan/pitch-craft-official/issues/new?template=bug_report.yml)
 
-## Download Pitch Craft 0.1.8
+## Download Pitch Craft 0.1.10
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [pitch-craft-0.1.8-linux-x64.AppImage](https://github.com/hannes-wan/pitch-craft-official/releases/download/v0.1.8/pitch-craft-0.1.8-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [pitch-craft-0.1.8-macos-universal.dmg](https://github.com/hannes-wan/pitch-craft-official/releases/download/v0.1.8/pitch-craft-0.1.8-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [pitch-craft-0.1.8-windows-x64-setup.exe](https://github.com/hannes-wan/pitch-craft-official/releases/download/v0.1.8/pitch-craft-0.1.8-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [pitch-craft-0.1.10-linux-x64.AppImage](https://github.com/hannes-wan/pitch-craft-official/releases/download/v0.1.10/pitch-craft-0.1.10-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [pitch-craft-0.1.10-macos-universal.dmg](https://github.com/hannes-wan/pitch-craft-official/releases/download/v0.1.10/pitch-craft-0.1.10-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [pitch-craft-0.1.10-windows-x64-setup.exe](https://github.com/hannes-wan/pitch-craft-official/releases/download/v0.1.10/pitch-craft-0.1.10-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/pitch-craft/download/).
 
@@ -36,9 +36,9 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 > **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
 
-### Tune a phrase one note at a time
+### Hear one flat note come up to pitch
 
-Listen to a vocal take, find the note that drifts and adjust it without changing the rest of the phrase.
+We lowered the E♭4 on “hour” in The Long Way Home for this demo. At 0:04, compare the vibrato on Flat note and Tuned note.
 
 ### Vocal pitch correction, note by note
 
@@ -56,20 +56,20 @@ Record a lead vocal in Pitch Craft. With Pro, add a third above or below it, or 
 
 Export the lead and each harmony as separate 24-bit WAV or FLAC files. Use MIDI to double the melody on a synth.
 
-### Choose the notes to edit
+### Try it on your own vocal
 
-- Record a voice or open a take and inspect the detected notes. Listen to the transition into each note before moving it.
-- Adjust the pitch centre and timing separately. Use Scale Lock to keep edits in key.
+- Open an isolated lead vocal in the standalone app. Select a note and choose Loop note.
+- If the voice slides into tune, keep the slide. If the vowel stays flat, drag the note up.
 
-### Keep the character of the take
+### When only the end goes flat
 
-- Change vibrato, pitch drift and formants on the notes that need work.
-- Use A/B on the same words to compare the edit with the original singer.
+- Raise Drift Fix a little on that note. Start with Vibrato Keep at 100%.
+- Switch between Original and Edited. Listen for a steadier ending with the vibrato intact.
 
-### Build a harmony from the lead
+### Send just the phrase to your DAW
 
-- Pro adds multi-voice harmony and alignment to a MIDI guide. Save the session as a Pitch Craft project.
-- Export individual parts for mixing, a 24-bit WAV or FLAC recording, or MIDI for another instrument.
+- End loop restores your previous loop. Check that only the phrase you want is looping.
+- With Professional or Team, choose File → Export Audio… and change Time range from Whole take to Loop.
 
 ## Community Edition is genuinely useful
 
@@ -83,25 +83,25 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### Pitch curve and waveform
 
-![Pitch curve and waveform — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-workbench-dark-01-17709e89d2.webp)
+![Pitch curve and waveform — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-workbench-dark-01-04ae3a8a5e.webp)
 
-The white line follows the singer’s pitch inside each note. The keyboard at left shows the target pitch.
+In Starlight Vocal Take, the selected E4 is low. Follow the white line up to G4.
 
 ### Adjust one note
 
-![Adjust one note — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-workbench-light-01-8b05da9218.webp)
+![Adjust one note — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-workbench-light-01-ecc58e3dab.webp)
 
 In the light theme, the inspector shows pitch offset, gain and formant controls for the selected note.
 
 ### A second take
 
-![A second take — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-recording-harmony-01-d54e209cbe.webp)
+![A second take — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-recording-harmony-01-95755ad857.webp)
 
 The red counter shows the recording time. The harmony controls on the right add a third or a double.
 
 ### 24-bit vocal export
 
-![24-bit vocal export — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-export-modal-01-e1dfe3e08d.webp)
+![24-bit vocal export — Pitch Craft](https://images.hannes-software.com/assets/pitch-craft/screenshots/pitch-export-modal-01-452155b9a2.webp)
 
 Choose the full mix, lead or harmony stems and set the file format, sample rate and dither.
 
@@ -139,6 +139,20 @@ No. Pitch detection, editing and audio rendering run on your computer. You can w
 <summary><strong>Can I tune a note without losing the singer’s vibrato?</strong></summary>
 
 Yes. Select the note and adjust its pitch centre. Use Vibrato Keep to retain the movement around that pitch. Loop the start of the word to check that the slide into the note still sounds right.
+
+</details>
+
+<details>
+<summary><strong>Should I correct a blue note that sounds fine with the band?</strong></summary>
+
+With Scale Lock off, try moving the note a semitone toward its resolution. Hum the bass under both Original and Edited. Keep the blue note if the edit makes the phrase settle a beat early.
+
+</details>
+
+<details>
+<summary><strong>The vocal sounds doubled when I bring the correction into the mix. Did I overdo it?</strong></summary>
+
+Solo the corrected vocal in your DAW, then check whether the dry track is also playing. To judge the edit, line up both takes and switch between them over the same backing. Listen to one lead at a time.
 
 </details>
 
